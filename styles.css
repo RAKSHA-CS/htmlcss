@@ -1,0 +1,62 @@
+
+body{
+    text-align: center;
+    background-color: #ff7eff;
+    align-items: center;
+    margin: auto;
+    padding: auto;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.profile-card{
+    background: white;
+    width: 320px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    text-align: center;
+    box-shadow: 0 10px 30px;
+
+}
+
+.profile-img{
+    width:120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid black;
+    margin-bottom: 20px;
+}
+button{
+    background-color: white;
+    text-align: center;
+    gap: 10px;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    
+
+}
+
+.social-links{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+
+}
+
+.social-links a{
+    text-decoration: none;
+    color: aqua;
+    font-weight: bold;
+    transition: all 3s ease;
+
+}
+.social-links a hover{
+    color: blue;
+}

@@ -1,0 +1,65 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffff;
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+
+.left {
+    flex: 1;
+}
+
+.left h3 {
+    font-size: 18px;
+    color: #333;
+}
+
+.left h1 {
+    font-size: 40px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.role {
+    margin-top: 5px;
+    color: #666;
+}
+
+.social {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.social a {
+    text-decoration: none;
+    background: #eee;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+.right img {
+    width: 260px;
+    border-radius: 10px;
+}
